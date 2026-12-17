@@ -38,4 +38,4 @@ I combine clinical practice with formal training in **clinical genetics** (UPV),
 
 ---
 
-🔗 [LinkedIn](https://linkedin.com/in/jimena-taciana-garcia) · ✉️ garciajimenat@gmail.com · 🌐 [jigarcia-2.github.io](https://jigarcia-2.github.io)
+🔗 [LinkedIn](https://linkedin.com/in/jimena-taciana-garcia) · ✉️ jimena.garcia187@gmail.com · 🌐 [jigarcia-2.github.io](https://jigarcia-2.github.io)
