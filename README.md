@@ -1,46 +1,41 @@
 # Jimena Taciana García, MD
-### Physician | Pharmacovigilance & Drug Safety | Healthcare Analytics | Clinical Data & Visualization
+### Physician · Reproductive Medicine · Clinical Genetics · Real-World Data
 
-📍 **Buenos Aires, Argentina**
+📍 **Buenos Aires, Argentina** · EU citizen (Italian) · Remote / international
 
-I am a physician moving into pharmacovigilance and medical safety — a path I chose deliberately, because I believe the most meaningful safety insights come from someone who has lived the clinical reality behind the data.
+I am an OB-GYN and reproductive medicine specialist with 10+ years of clinical practice, now working where clinical medicine meets data.
 
-With 10+ years in real hospital and fertility care settings, I know what it means when a number changes in a dataset — it's a patient, a decision, a life. That context is what I bring to every safety signal, pipeline, report and visualization I build.
+I know what it means when a number changes in a dataset: it's a patient, a decision, a life. That context is what I bring to every pipeline, safety analysis, report and visualization I build.
 
-Today I work at the intersection of clinical medicine and data science, focusing on pharmacovigilance signal detection, data reporting and multi-source analytics for pharma and health-tech contexts. Formally trained in Bioinformatics and Data Science, I build reproducible pipelines that translate complex healthcare and safety datasets into clear, actionable insights — because data only matters when people can understand it and act on it.
+I combine clinical practice with formal training in **clinical genetics** (UPV), **bioinformatics** (MSc, VIU) and **data science** (MSc in progress, ITBA). My work focuses on real-world evidence and drug safety, single-cell genomics in reproductive biology, and clinical data reporting that teams can act on.
 
-I invite you to explore my projects, which reflect my way of interpreting numbers within their proper healthcare and clinical context.
+🌐 **Portfolio with an interactive map of my work: [jigarcia-2.github.io](https://jigarcia-2.github.io)**
 
-### Selected Projects
-- **Pharmacovigilance Signal Detection in FAERS (MSc Thesis, in progress)**
-  Python · SQL · MedDRA coding · Disproportionality analysis (PRR, ROR, BCPNN)
-  236M+ FAERS records processed · polypharmacy safety signals in reproductive medicine
+---
 
-- **Personal Health Behavioral Analytics — Data Reporting & Visualization**
-  Tableau | Flourish | Datawrapper | RAWGraphs | Python | R
-  6-stage pipeline · 4 data sources · KPI reporting · web storytelling
+### Selected projects
 
-- **Public Health Hospital Analytics — PostgreSQL / OLAP**
-  SQL · KPI reporting · cost recovery · healthcare decision support
+| Project | What it does | Stack |
+|---|---|---|
+| **Polypharmacy safety in reproductive medicine** — MSc thesis, in progress · [work sample (PDF)](https://jigarcia-2.github.io/rwe-work-sample.pdf) | 52 quarterly FAERS extracts, 16.7M unique cases, 4,001 fertility cases. Six reproducible treatment patterns found with NMF; signal detection (PRR, ROR, BCPNN) is next. | Python · SQL · DuckDB · MedDRA |
+| [**Endometrial organoid scRNA-seq pipeline**](https://github.com/jigarcia-2/endometrium-singlecell-pipeline) | Reproducible pipeline for 118,672 cells × 27,254 genes to explore stem/progenitor programs in human endometrium. | R · Seurat |
+| [**Personal health behavioral analytics**](https://github.com/jigarcia-2/infovis) · [live](https://jigarcia-2.github.io/infovis/visualizacion_datos_personales/) | Six-stage pipeline integrating four data sources into four interactive visualizations and a storytelling report. | Tableau · Flourish · Datawrapper · RAWGraphs · Python · R |
+| [**Public health hospital analytics**](https://github.com/jigarcia-2/public-health-hospital-analytics) | PostgreSQL model and OLAP queries for productivity, absenteeism and cost recovery. | SQL · PostgreSQL · OLAP |
+| [**Breast cancer classification**](https://github.com/jigarcia-2/breast-cancer-svm) | SVM (polynomial and RBF kernels) evaluated on sensitivity, specificity and AUC. | R · caret · e1071 |
+| [**EEG cognitive state classification**](https://github.com/jigarcia-2/eeg-cognitive-state-classification) | 8-channel EEG pipeline with 104 features per window; 93% accuracy across three states. | Python · SciPy · scikit-learn |
+| [**Chest X-ray classification**](https://github.com/jigarcia-2/rx_analysis) | MobileNetV2 transfer learning for COVID-19, normal and viral pneumonia, with per-class error analysis. | Python · CNN |
 
-- **Breast Cancer SVM Model**
-  Supervised ML · clinically relevant metrics · decision support
+---
 
-- **Endometrial Organoid scRNA-seq Pipeline**
-  R · Seurat · 118.672 cells x 27.254 genes · reproducible bioinformatics workflow
+### 🛠 Stack
+**Clinical genetics:** precision medicine · genetic diagnosis · PGT · scRNA-seq (Seurat)
+**Drug safety & RWE:** FAERS · MedDRA · disproportionality analysis (PRR / ROR / BCPNN) · ICH-GCP
+**Languages:** R · Python · SQL
+**Data:** PostgreSQL · DuckDB · ETL · KPI reporting
+**Machine learning:** supervised and unsupervised models · NMF · SVM · CNN (transfer learning)
+**Visualization:** Tableau · Flourish · Datawrapper · RAWGraphs · ggplot2 · Power BI (in progress)
+**Tools:** Git · GitHub · Excel (advanced)
 
+---
 
-### 🛠 Technical Stack
-**Pharmacovigilance**: MedDRA coding · FAERS · Disproportionality Analysis (PRR/ROR/BCPNN) · ICH-GCP
-**Languages**: R · Python · SQL
-**Visualization**: Tableau · Flourish · Datawrapper · RAWGraphs · Power BI (in progress)
-**Data**: PostgreSQL · ETL/cleaning · data transformation · KPI reporting
-**ML/AI**: Machine Learning · Deep Learning
-**Bioinformatics**: Seurat · scRNA-seq
-**Tools**: Git · GitHub · Excel (Advanced)
-
-
-🔗 LinkedIn: https://linkedin.com/in/jimena-taciana-garcia
-🔗 Email: garciajimenat@gmail.com
-🔗 Portfolio:  https://jigarcia-2.github.io
-
+🔗 [LinkedIn](https://linkedin.com/in/jimena-taciana-garcia) · ✉️ garciajimenat@gmail.com · 🌐 [jigarcia-2.github.io](https://jigarcia-2.github.io)
